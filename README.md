@@ -289,25 +289,3 @@ Dice = (2 × |Prediction ∩ Ground Truth|) / (|Prediction| + |Ground Truth|)
 ```
 
 **Relationship**: `Dice = 2 × IoU / (1 + IoU)`
-
----
-
-## References
-
-1. **U-Net**: Ronneberger, O., Fischer, P., & Brox, T. (2015). U-Net: Convolutional Networks for Biomedical Image Segmentation. *MICCAI*.
-   
-2. **Oxford-IIIT Pets**: Parkhi, O. M., Vedaldi, A., Zisserman, A., & Jawahar, C. V. (2012). Cats and Dogs. *CVPR*.
-
----
-
-## License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
----
-
-<div align="center">
-
-**Made with ❤️ using PyTorch**
-
-</div>
