@@ -22,7 +22,7 @@ This project implements a U-Net model for semantic segmentation on the Oxford-II
 
 - 🏗️ **Classic U-Net Architecture** with skip connections
 - 📊 **Combined BCE + Dice Loss** for balanced training
-- 📈 **IoU & Dice Score** evaluation metrics
+- 📈 **IoU and Dice Score** evaluation metrics
 - 🔄 **Data Augmentation** (horizontal flip, random crop)
 - 📸 **Visualization Tools** for predictions and training curves
 
