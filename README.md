@@ -272,7 +272,7 @@ Dice = (2 × |Prediction ∩ Ground Truth|) / (|Prediction| + |Ground Truth|)
 
 ## Metrics
 
-### IoU (Intersection over Union)
+### IoU 
 
 Also known as Jaccard Index:
 
