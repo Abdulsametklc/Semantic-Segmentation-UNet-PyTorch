@@ -44,7 +44,7 @@ Bu proje, Oxford-IIIT Pets veri seti üzerinde semantik segmentasyon için U-Net
 
 ## Dataset
 
-### Oxford-IIIT Pets Dataset
+### Oxford-IIIT Pets
 
 The dataset contains 7,390 images of 37 different pet breeds with pixel-level segmentation masks.
 
